@@ -575,6 +575,20 @@ const quests = [
     section
   })),
 
+  ...[11, 8, 10, 13].map((count, index) => ({
+    id: "lesson5_" + (index + 1),
+    title: "Lesson 5-" + (index + 1) + "（" + count + "語・掲載順）",
+    boss: "単語ヴィーナス",
+    bossLife: count,
+    playerLife: 10,
+    enemyImg: "images/enemies/word_venus.png",
+    backgroundImg: "images/backgrounds/dungeon_unit2.png",
+    mode: "area",
+    unit: "Lesson5",
+    area: "lesson5_" + (index + 1),
+    wordType: "word",
+    ordered: true
+  })),
 ];
 
 const GRADE1_DUNGEONS = [
@@ -1148,7 +1162,7 @@ let venusAlignmentObserver;
 function alignVenusEyes() {
   const enemy = $("enemyImg");
   const player = document.querySelector(".player-img");
-  if (!enemy || !player || state.currentQuest?.mode !== "unit4_test") return;
+  if (!enemy || !player || (state.currentQuest?.mode !== "unit4_test" && state.currentQuest?.unit !== "Lesson5")) return;
   if (!player.offsetHeight || !enemy.offsetHeight) return;
   const playerBottom = parseFloat(getComputedStyle(player).bottom) || 0;
   enemy.style.bottom = (playerBottom + player.offsetHeight * 0.734 - enemy.offsetHeight * 0.765) + "px";
@@ -2031,6 +2045,7 @@ function getQuestWords(quest, forBattle = true) {
 
   if (!forBattle) return filtered;
   const limit = quest.bossLife;
+  if (quest.ordered) return filtered.slice(0, limit);
   const progressKey = quest.mode === "grade2_term_test_words"
     ? "wordTranslation"
     : quest.mode === "grade2_term_fill_written"
@@ -2088,7 +2103,7 @@ function startQuest(questId) {
   }
 
   state.currentQuest = quest;
-  state.battleDeck = shuffle(words);
+  state.battleDeck = quest.ordered ? [...words] : shuffle(words);
   state.currentWord = null;
   state.questionCount = 0;
   state.correct = 0;

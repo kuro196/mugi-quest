@@ -15485,5 +15485,635 @@ window.MUGI_WORDS = [
       "sincerely"
     ],
     "no": "153"
+  },
+  {
+    "id": "lesson5_1_01",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "universal",
+    "ja": "全ての人々の",
+    "pron": "ユニバーサル",
+    "answers": [
+      "universal"
+    ],
+    "no": "001"
+  },
+  {
+    "id": "lesson5_1_02",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "design",
+    "ja": "デザイン",
+    "pron": "デザイン",
+    "answers": [
+      "design"
+    ],
+    "no": "002"
+  },
+  {
+    "id": "lesson5_1_03",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "fair",
+    "ja": "博覧会、フェア",
+    "pron": "フェア",
+    "answers": [
+      "fair"
+    ],
+    "no": "003"
+  },
+  {
+    "id": "lesson5_1_04",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "bottle",
+    "ja": "びん、ボトル",
+    "pron": "ボトル",
+    "answers": [
+      "bottle"
+    ],
+    "no": "004"
+  },
+  {
+    "id": "lesson5_1_05",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "automatic",
+    "ja": "自動式の",
+    "pron": "オートマティック",
+    "answers": [
+      "automatic"
+    ],
+    "no": "005"
+  },
+  {
+    "id": "lesson5_1_06",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "adjustable",
+    "ja": "調節可能な",
+    "pron": "アジャスタブル",
+    "answers": [
+      "adjustable"
+    ],
+    "no": "006"
+  },
+  {
+    "id": "lesson5_1_07",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "public",
+    "ja": "公の、公共の",
+    "pron": "パブリック",
+    "answers": [
+      "public"
+    ],
+    "no": "007"
+  },
+  {
+    "id": "lesson5_1_08",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "touch",
+    "ja": "～にさわる、ふれる",
+    "pron": "タッチ",
+    "answers": [
+      "touch"
+    ],
+    "no": "008"
+  },
+  {
+    "id": "lesson5_1_09",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "product",
+    "ja": "製品",
+    "pron": "プロダクト",
+    "answers": [
+      "product"
+    ],
+    "no": "009"
+  },
+  {
+    "id": "lesson5_1_10",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "facility",
+    "ja": "施設、設備",
+    "pron": "ファシリティ",
+    "answers": [
+      "facility"
+    ],
+    "no": "010"
+  },
+  {
+    "id": "lesson5_1_11",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_1",
+    "floor": 1,
+    "type": "word",
+    "en": "city hall",
+    "ja": "市役所",
+    "pron": "シティ ホール",
+    "answers": [
+      "city hall"
+    ],
+    "no": "011"
+  },
+  {
+    "id": "lesson5_2_01",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_2",
+    "floor": 2,
+    "type": "word",
+    "en": "staff",
+    "ja": "職員、従業員",
+    "pron": "スタッフ",
+    "answers": [
+      "staff"
+    ],
+    "no": "012"
+  },
+  {
+    "id": "lesson5_2_02",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_2",
+    "floor": 2,
+    "type": "word",
+    "en": "tap",
+    "ja": "～を軽くたたく",
+    "pron": "タップ",
+    "answers": [
+      "tap"
+    ],
+    "no": "013"
+  },
+  {
+    "id": "lesson5_2_03",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_2",
+    "floor": 2,
+    "type": "word",
+    "en": "castanets",
+    "ja": "カスタネット",
+    "pron": "カスタネッツ",
+    "answers": [
+      "castanets"
+    ],
+    "no": "014"
+  },
+  {
+    "id": "lesson5_2_04",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_2",
+    "floor": 2,
+    "type": "word",
+    "en": "both",
+    "ja": "両方",
+    "pron": "ボウス",
+    "answers": [
+      "both"
+    ],
+    "no": "015"
+  },
+  {
+    "id": "lesson5_2_05",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_2",
+    "floor": 2,
+    "type": "word",
+    "en": "left-handed",
+    "ja": "左利きの、左利き用の",
+    "pron": "レフト ハンディッド",
+    "answers": [
+      "left-handed"
+    ],
+    "no": "016"
+  },
+  {
+    "id": "lesson5_2_06",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_2",
+    "floor": 2,
+    "type": "word",
+    "en": "right-handed",
+    "ja": "右利きの、右利き用の",
+    "pron": "ライト ハンディッド",
+    "answers": [
+      "right-handed"
+    ],
+    "no": "017"
+  },
+  {
+    "id": "lesson5_2_07",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_2",
+    "floor": 2,
+    "type": "word",
+    "en": "over here",
+    "ja": "こちらに、こちらでは",
+    "pron": "オウバー ヒア",
+    "answers": [
+      "over here"
+    ],
+    "no": "018"
+  },
+  {
+    "id": "lesson5_2_08",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_2",
+    "floor": 2,
+    "type": "word",
+    "en": "thanks to",
+    "ja": "～のおかげで",
+    "pron": "サンクス トゥー",
+    "answers": [
+      "thanks to"
+    ],
+    "no": "019"
+  },
+  {
+    "id": "lesson5_3_01",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "useful",
+    "ja": "役に立つ、有用な",
+    "pron": "ユースフル",
+    "answers": [
+      "useful"
+    ],
+    "no": "020"
+  },
+  {
+    "id": "lesson5_3_02",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "sign",
+    "ja": "標識、看板、掲示",
+    "pron": "サイン",
+    "answers": [
+      "sign"
+    ],
+    "no": "021"
+  },
+  {
+    "id": "lesson5_3_03",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "young",
+    "ja": "若い、幼い",
+    "pron": "ヤング",
+    "answers": [
+      "young"
+    ],
+    "no": "022"
+  },
+  {
+    "id": "lesson5_3_04",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "ramp",
+    "ja": "スロープ",
+    "pron": "ランプ",
+    "answers": [
+      "ramp"
+    ],
+    "no": "023"
+  },
+  {
+    "id": "lesson5_3_05",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "stairs",
+    "ja": "階段",
+    "pron": "ステアーズ",
+    "answers": [
+      "stairs"
+    ],
+    "no": "024"
+  },
+  {
+    "id": "lesson5_3_06",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "wheelchair",
+    "ja": "車いす",
+    "pron": "ウィールチェア",
+    "answers": [
+      "wheelchair"
+    ],
+    "no": "025"
+  },
+  {
+    "id": "lesson5_3_07",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "pull",
+    "ja": "～をひく、ひっぱる",
+    "pron": "プル",
+    "answers": [
+      "pull"
+    ],
+    "no": "026"
+  },
+  {
+    "id": "lesson5_3_08",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "baggage",
+    "ja": "手荷物",
+    "pron": "バギッジ",
+    "answers": [
+      "baggage"
+    ],
+    "no": "027"
+  },
+  {
+    "id": "lesson5_3_09",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "baby",
+    "ja": "赤ん坊",
+    "pron": "ベイビー",
+    "answers": [
+      "baby"
+    ],
+    "no": "028"
+  },
+  {
+    "id": "lesson5_3_10",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_3",
+    "floor": 3,
+    "type": "word",
+    "en": "presentation",
+    "ja": "発表、プレゼンテーション",
+    "pron": "プレゼンテイション",
+    "answers": [
+      "presentation"
+    ],
+    "no": "029"
+  },
+  {
+    "id": "lesson5_4_01",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "American",
+    "ja": "アメリカの、アメリカ人の",
+    "pron": "アメリカン",
+    "answers": [
+      "American"
+    ],
+    "no": "030"
+  },
+  {
+    "id": "lesson5_4_02",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "professor",
+    "ja": "教授",
+    "pron": "プロフェッサー",
+    "answers": [
+      "professor"
+    ],
+    "no": "031"
+  },
+  {
+    "id": "lesson5_4_03",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "childhood",
+    "ja": "子供のころ",
+    "pron": "チャイルドフッド",
+    "answers": [
+      "childhood"
+    ],
+    "no": "032"
+  },
+  {
+    "id": "lesson5_4_04",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "remove",
+    "ja": "～を取り除く",
+    "pron": "リムーブ",
+    "answers": [
+      "remove"
+    ],
+    "no": "033"
+  },
+  {
+    "id": "lesson5_4_05",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "barrier",
+    "ja": "壁、障壁",
+    "pron": "バリア",
+    "answers": [
+      "barrier"
+    ],
+    "no": "034"
+  },
+  {
+    "id": "lesson5_4_06",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "disabled",
+    "ja": "体の不自由な",
+    "pron": "ディスエイブルド",
+    "answers": [
+      "disabled"
+    ],
+    "no": "035"
+  },
+  {
+    "id": "lesson5_4_07",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "regardless",
+    "ja": "何があっても、とにかく",
+    "pron": "リガードレス",
+    "answers": [
+      "regardless"
+    ],
+    "no": "036"
+  },
+  {
+    "id": "lesson5_4_08",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "ability",
+    "ja": "能力、才能",
+    "pron": "アビリティ",
+    "answers": [
+      "ability"
+    ],
+    "no": "037"
+  },
+  {
+    "id": "lesson5_4_09",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "situation",
+    "ja": "立場、状況、場面",
+    "pron": "シチュエイション",
+    "answers": [
+      "situation"
+    ],
+    "no": "038"
+  },
+  {
+    "id": "lesson5_4_10",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "found",
+    "ja": "～を創立する",
+    "pron": "ファウンド",
+    "answers": [
+      "found"
+    ],
+    "no": "039"
+  },
+  {
+    "id": "lesson5_4_11",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "center",
+    "ja": "中心地、センター",
+    "pron": "センター",
+    "answers": [
+      "center"
+    ],
+    "no": "040"
+  },
+  {
+    "id": "lesson5_4_12",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "spread",
+    "ja": "～を広げる、広める",
+    "pron": "スプレッド",
+    "answers": [
+      "spread"
+    ],
+    "no": "041"
+  },
+  {
+    "id": "lesson5_4_13",
+    "unit": "Lesson5",
+    "grade": 2,
+    "area": "lesson5_4",
+    "floor": 4,
+    "type": "word",
+    "en": "accessible",
+    "ja": "使いやすい、行きやすい",
+    "pron": "アクセシブル",
+    "answers": [
+      "accessible"
+    ],
+    "no": "042"
   }
 ];
